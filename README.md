@@ -1,6 +1,9 @@
 # Home-Loan-Default-Risk-Management
 
-# Home Credit Default Risk Prediction
+## Datasets
+Due to GitHub's file size limits, all 7 dataset files (`application_train.csv`, `bureau.csv`, `bureau_balance.csv`, `credit_card_balance.csv`, `installments_payments.csv`, `POS_CASH_balance.csv`, and `previous_application.csv`) are hosted in GitHub Releases:
+* [Download All Datasets (GitHub Releases)](https://github.com/hari-hp07/Home-Loan-Default-Risk-Management/releases/tag/DATASET)
+*
 
 ![Python](https://img.shields.io/badge/python-3.8+-blue.svg)
 ![Scikit-Learn](https://img.shields.io/badge/sklearn-Latest-orange.svg)
